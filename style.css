@@ -1,0 +1,156 @@
+body {
+  font-family: 'Tahoma', 'Arial', 'Cairo';
+  background-color: #004847;
+  color: #ecf3ec;
+  text-align: center;
+  margin: 260px;
+  padding: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  margin: 20px;
+  font-size: 50px;
+  color: #edf1ed;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.card {
+  background-color: #edf1ed;
+  padding: 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #1b5e20;
+  font-size: 30px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: #abc7ad;
+  transform: scale(1.05);
+}
+form input {
+  width: 250px;          /* عرض أكبر */
+  padding: 12px;         /* مسافة داخلية أكبر */
+  font-size: 18px;       /* حجم الخط أكبر */
+  border-radius: 8px;    /* زوايا ناعمة */
+  border: 1px solid #2e7d32;
+  margin-bottom: 10px;
+}
+
+form input::placeholder {
+  font-size: 18px;       /* حجم الخط للـ placeholder */
+  color: #388e3c;        /* لون placeholder */
+}
+
+.home-btn {
+  position: absolute;     /* يخلي الزرار ثابت */
+  top: 15px;              /* مسافة من فوق */
+  left: 15px;             /* أقصى الشمال */
+  padding: 10px 20px;
+  background-color: #2e7d32;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}
+
+.submit-btn {
+  background-color: #2e7d32;
+  color: white;
+  font-size: 20px;       /* حجم الخط أكبر */
+  padding: 15px 30px;    /* مساحة داخلية أكبر */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}
+
+.image-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.image-links img {
+  border: 3px solid #2e7d32;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.image-links img:hover {
+  transform: scale(1.05);
+}
+
+.future-detail .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.back-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 10px 20px;
+  background-color: #2e7d32;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}
+
+
+body.home {
+  background-image: url("images/WhatsApp\ Image\ 2026-02-19\ at\ 10.26.43\ PM.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+body.reasons {
+  background-image: url("images/WhatsApp\ Image\ 2026-02-19\ at\ 10.53.43\ PM.jpeg");
+  background-size: cover;
+  background-position: center;
+
+}
+
+body.future {
+  background-image: url("images/WhatsApp\ Image\ 2026-02-19\ at\ 11.22.24\ PM.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+body.volunteer {
+  background-image: url("images/WhatsApp\ Image\ 2026-02-19\ at\ 10.37.08\ PM.jpeg");
+  background-size: cover;
+  background-position: center;
+}
